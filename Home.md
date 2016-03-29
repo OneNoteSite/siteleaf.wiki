@@ -1,6 +1,9 @@
 Jordan tasks he can do without design/or design’s complete:
-* <input type="checkbox"/>Sticky Header
-* ·         All Platforms module
-* ·         Alerts
-* ·         Murtuza draft build handoff
-* ·         Footer – after design
+
+* ☑ Murtuza draft build handoff
+* ☑ 16:9 Hero Javascript
+* ☐ Sticky Header
+* ☐ 16:9 Hero CSS
+* ☐ All Platforms module
+* ☐ Alerts
+* ☐ Footer – after design
