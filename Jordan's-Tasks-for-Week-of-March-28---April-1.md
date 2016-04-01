@@ -10,11 +10,11 @@ Jordan tasks he can do without design/or design’s complete:
 ***
 ### In Progress
 
-* ☐ 16:9 Hero CSS _In Progress_
+* ☐ 16:9 Hero CSS
 
 ***
 ### To Do
 
-* ☐ All Platforms module
 * ☐ Alerts
-* ☐ Footer – after design
+* ☐ All Platforms module - Awaiting Designs
+* ☐ Footer – Awaiting Designs
